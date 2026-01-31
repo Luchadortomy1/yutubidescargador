@@ -1,50 +1,13 @@
-# Welcome to your Expo app 👋
+no le va a servir la app por que ocupa instalar algunas cosas profe
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+se tiene que tener el ffmpeg y el yt-dlp
 
-## Get started
+y poner esto en la terminal de la carpeta server
+server> $Env:FFMPEG_BIN = "C:\ffmpeg\bin\ffmpeg.exe"
+server> $Env:REMOTE_COMPONENTS = "ejs:github"
+server> $Env:JS_RUNTIME = "node"
+server> node server.js
 
-1. Install dependencies
+en otra terminal pus ya la pagina, y ya le pega el link y se le descarga lo que puso de yutubi y asi, creame que si sirve profe se lo juro 😭
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+no supe que rollo con este trabajo por que falte cuando lo dejo pero dijeron de hacer una pagina de lo que sea y pues aprovece pa hacer algo que queria desde hace tiempo👍
